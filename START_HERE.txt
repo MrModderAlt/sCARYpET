@@ -1,0 +1,103 @@
+========================================
+HORROR GAMES - START HERE
+========================================
+
+QUICK START:
+============
+
+1. Double-click: RUN_GAMES.bat
+   (This opens the game menu)
+
+OR run from Command Prompt:
+   python launcher.py
+
+---
+
+MANUAL SETUP (If games don't open):
+===================================
+
+1. Install Python 3.7+ from:
+   https://www.python.org/downloads/
+   
+   IMPORTANT: Check "Add Python to PATH" during installation
+
+2. After installing Python, install Pillow:
+   Open Command Prompt and run:
+   
+   python -m pip install pillow
+
+3. Run the games:
+   Double-click RUN_GAMES.bat
+   
+   OR in Command Prompt:
+   python launcher.py
+
+---
+
+INDIVIDUAL GAMES:
+=================
+
+To run a specific game directly:
+
+Fake Virus Game:
+  python horror_game.py
+
+Scary Pet Game:
+  python scary_pet.py
+
+---
+
+TEST YOUR SETUP:
+================
+
+To check if everything is installed correctly:
+  python test_games.py
+
+---
+
+TROUBLESHOOTING:
+================
+
+"python is not recognized"
+  -> Python not installed or not in PATH
+  -> Reinstall Python and check "Add to PATH"
+
+"ModuleNotFoundError: No module named 'PIL'"
+  -> Pillow not installed
+  -> Run: python -m pip install pillow
+
+"ModuleNotFoundError: No module named 'tkinter'"
+  -> Tkinter not installed
+  -> Reinstall Python with tcl/tk support
+
+Game window won't open
+  -> Check test_games.py output
+  -> Make sure all dependencies are installed
+
+---
+
+FEATURES:
+=========
+
+HORROR GAME:
+- Fake virus prank
+- Windows error messages
+- Wallpaper changes
+- BSOD effect
+- Screen flashing
+
+SCARY PET:
+- Cute pet at start
+- Becomes scary as you play
+- 8 mini-games
+- Creepy error messages
+- PC SHUTDOWN on nightmare mode
+- Ghost encounter on restart
+
+---
+
+For more info, read:
+  README.md
+  SETUP_GUIDE.txt
+
+========================================

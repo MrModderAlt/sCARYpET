@@ -1,0 +1,241 @@
+========================================
+SCARY PET - ENDING SYSTEM GUIDE
+========================================
+
+OVERVIEW:
+=========
+The Scary Pet game features a unique "15 Endings" system where your gameplay 
+determines which ending you receive. Codes collected throughout the game unlock 
+different final scenarios.
+
+HOW THE SYSTEM WORKS:
+====================
+
+1. CODE COLLECTION:
+   - As you play, codes appear in various games
+   - Each code is a unique 8-character hexadecimal string (0-9, A-F)
+   - A counter shows "Codes Found: X/15"
+   - Codes are automatically tracked
+
+2. WHERE CODES APPEAR:
+   Game 3 (Glitch Start):     First code generated
+   Game 4 (Chase Pet):         Second code appears during chase sequence
+   Game 7 (Mirror Game):       Third code in mirror animation
+   Game 8 (Nightmare Mode):    3-5 additional codes created on Desktop
+   
+   Total possible: 8+ codes per playthrough
+
+3. CODE FILES ON DESKTOP:
+   When nightmare mode is triggered:
+   - Files created on Desktop: CODE_1_XXXXXXXX.txt, CODE_2_XXXXXXXX.txt, etc.
+   - Each file contains the code and timestamp
+   - Codes are also stored in the game memory
+   - Player doesn't need to manually collect files
+
+4. DECODE BUTTON:
+   - Red button at bottom of game window
+   - Only clickable after collecting at least 1 code
+   - Shows "Codes Found: X/15" indicator
+   - Click to trigger ending sequence
+
+5. ENDING CALCULATION:
+   - All collected codes are summed (hexadecimal values)
+   - Sum is divided by 15 and remainder determines ending (1-15)
+   - Different code combinations = potentially different endings
+   - Same codes = same ending every time
+
+========================================
+15 SECRET ENDINGS:
+========================================
+
+ENDING 1: FREEDOM
+   "You decoded the truth.
+    The pet releases you.
+    You are free... for now."
+   Meaning: Temporary escape, but the threat remains
+
+ENDING 2: ASCENSION
+   "You become one with the pet.
+    No more separation.
+    You are eternal."
+   Meaning: Fusion with the entity, transcendence achieved
+
+ENDING 3: LOOP
+   "You realize you are the pet.
+    It's been you all along.
+    Everything repeats."
+   Meaning: The player WAS the pet, infinite recursion
+
+ENDING 4: DELETION
+   "The codes erase everything.
+    The pet is gone.
+    So are you."
+   Meaning: Mutual destruction, complete erasure
+
+ENDING 5: MERGER
+   "Human and pet merge.
+    A new entity awakens.
+    It hungers."
+   Meaning: Creation of something entirely new and dangerous
+
+ENDING 6: ESCAPE
+   "You break the simulation.
+    Codes were the exit.
+    Welcome to reality... or is it?"
+   Meaning: Unsure if escape is real or another layer
+
+ENDING 7: TRAPPED
+   "The codes trap you deeper.
+    You can't go back.
+    Forever in the loop."
+   Meaning: Decoding made things worse
+
+ENDING 8: ASCENDANT
+   "You achieve true power.
+    The pet bows to you.
+    But you're no longer human."
+   Meaning: Victory but at the cost of humanity
+
+ENDING 9: ISOLATION
+   "Only you understand.
+    You're alone now.
+    The pet was your only friend."
+   Meaning: Knowledge brings loneliness
+
+ENDING 10: RESET
+   "Everything returns to the start.
+    Cute pink pet again.
+    But you remember."
+   Meaning: Cycle restarts, carrying memories forward
+
+ENDING 11: DUALITY
+   "Two minds, one body.
+    You and the pet coexist.
+    Not always in harmony."
+   Meaning: Forced cohabitation of consciousnesses
+
+ENDING 12: REDEMPTION
+   "The pet was never evil.
+    It was just lonely.
+    You save each other."
+   Meaning: Compassionate ending, breaking the cycle
+
+ENDING 13: CONVERGENCE
+   "All timelines collapse.
+    Every version of you meets.
+    And the pet."
+   Meaning: Multiversal convergence event
+
+ENDING 14: TRANSCENDENCE
+   "You unlock something deeper.
+    The codes are a language.
+    You speak it."
+   Meaning: Understanding the true nature of reality
+
+ENDING 15: ETERNITY
+   "No ending exists.
+    You play forever.
+    The pet is content."
+   Meaning: Infinite gameplay, acceptance of cycle
+
+========================================
+GAMEPLAY PROGRESSION:
+========================================
+
+Early Games (1-2):     Happy pet interactions, no codes
+Mid Games (3-5):       Pet starts changing, first codes appear
+Late Games (6-7):      Dark atmosphere, more codes discovered
+Nightmare (8+):        Full corruption, mass code creation on Desktop
+
+Codes Found Progress:
+  0 codes:   "Find codes by playing more games!"
+  1-5 codes: Sufficient to decode, limited ending variety
+  6-10 codes: Good collection, more ending possibilities
+  11+ codes: Most codes found, any ending possible
+
+========================================
+REPLAY VALUE:
+========================================
+
+Since each playthrough generates random codes with different values:
+- Different code combinations lead to different endings
+- Players may need to replay multiple times to see all 15 endings
+- Each playthrough has unique codes on the Desktop
+- Ending determination is based on code arithmetic, ensuring variety
+
+Example:
+  Playthrough 1: Codes [A1B2C3D4, E5F6G7H8] → Ending 3
+  Playthrough 2: Codes [9X8Y7Z6W, 5V4U3T2S] → Ending 7
+  Playthrough 3: Codes [All same] → Back to Ending 3
+
+========================================
+SPECIAL FEATURES:
+========================================
+
+WALLPAPER CHANGE:
+- During nightmare mode, Desktop wallpaper changes
+- Shows your collected codes visually
+- Contains message: "FIND ALL 15"
+- Displays last 3 collected codes
+- Resets when game closes (unless PC shutdown triggered)
+
+DESKTOP FILES:
+- Code files created in your user's Desktop
+- Format: CODE_#_XXXXXXXX.txt
+- Contains decryption key and timestamp
+- Player can manually check what codes were created
+- Files persist after game closes (until manually deleted)
+
+ENDING WINDOW:
+- Shows ending title and description
+- Lists all codes collected (up to 15)
+- Display on dark background with neon colors
+- Can be closed but ending is permanent for that session
+
+ONE-TIME DECODE:
+- Can only decode once per game session
+- After decoding, "Already Decoded" warning appears
+- Must restart game to decode again with different codes
+- Prevents changing ending mid-game
+
+========================================
+STRATEGY TIPS:
+========================================
+
+To See Different Endings:
+1. Play multiple times to generate different random codes
+2. Collect codes from every game (3, 4, 7, and 8)
+3. Click DECODE after nightmare mode to see your ending
+4. Restart and repeat for different code combinations
+
+To See All 15 Endings:
+- May require 10-15+ playthroughs due to code randomization
+- Codes are randomly generated each time
+- Sum of codes mod 15 determines ending (1-15)
+- Strategic resets may help see more variety
+
+========================================
+TECHNICAL DETAILS:
+========================================
+
+Code Generation:
+  - 8-character hexadecimal strings
+  - Random selection from: 0123456789ABCDEF
+  - New codes generated each playthrough
+  - Stored in self.codes_found list
+
+Ending Calculation:
+  code_sum = sum(int(c, 16) for c in ''.join(self.codes_found)) % 15
+  ending_num = code_sum + 1  # Results in 1-15
+
+File Creation:
+  Location: Desktop directory (os.path.expanduser('~') + '/Desktop')
+  Files: CODE_#_XXXXXXXX.txt
+  Content: Decryption key, timestamp, "PART OF THE TRUTH"
+
+Wallpaper:
+  Path: ~\horror_nightmare.bmp
+  Colors: Black background, red text, magenta codes
+  Created using PIL (Pillow) Image and ImageDraw
+
+========================================

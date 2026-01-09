@@ -1,0 +1,178 @@
+================================
+  HORROR GAMES - SETUP GUIDE
+================================
+
+GAMES INCLUDED:
+1. HORROR GAME - A fake virus experience
+2. SCARY PET - A cute pet that becomes scary
+
+REQUIREMENTS:
+- Python 3.7+ (with pip)
+- Windows OS
+
+INSTALLATION STEPS:
+
+1. Install Python (if not already installed):
+   - Download from: https://www.python.org/downloads/
+   - IMPORTANT: Check "Add Python to PATH" during installation
+   - Download the latest 3.x version
+
+2. After installing Python, open Command Prompt and run:
+   
+   cd C:\Users\Mylo\Downloads\horror
+   pip install pillow pyinstaller
+
+3. To build the executables, run:
+
+   BUILD.bat
+
+4. The executables will be created in the "dist" folder:
+   - dist\HorrorGame.exe (fake virus game)
+   - dist\ScaryPet.exe (innocent pet that gets scary)
+   - dist\launcher.exe (menu to choose games)
+
+5. You can now run any .exe directly!
+
+TO RUN WITHOUT BUILDING (if Python is installed):
+   - Run: launcher.py (game menu)
+   - Or: horror_game.py directly (virus game)
+   - Or: scary_pet.py directly (pet game)
+
+===== GAME 1: HORROR GAME =====
+
+Fake virus that appears to:
+- Show real Windows error dialogs
+- Change your wallpaper
+- Flash screen red
+- Display corrupt system messages
+- Make error sounds
+- Simulate BSOD (Blue Screen of Death)
+- Move your mouse randomly
+
+Close the window to stop it completely.
+
+FEATURES:
+✓ Fake Windows error dialogs
+✓ BSOD effect
+✓ Wallpaper changes
+✓ Screen flashing
+✓ Corruption effect animations
+✓ Fake virus alerts
+✓ Mouse jitter effects
+✓ Sound effects
+
+===== GAME 2: SCARY PET =====
+
+Start with a cute pink pet you can interact with.
+Feed it, pet it, and play games with it.
+
+But the more games you play, the more the pet corrupts...
+
+PROGRESSION:
+Games 0-2: Cute pet
+Games 3-5: Worried/strange behavior + Creepy error messages appear
+Games 6-7: Disturbing appearance + More error cascades
+Games 8+: NIGHTMARE MODE - Full corruption + PC SHUTDOWN!
+
+GAMES IN PET:
+- Number game (simple, innocent)
+- Memory game (innocent)
+- Chase pet (starts getting weird + creepy messages)
+- Follow pet (pet gets faster + error cascades)
+- Eye staring game (watching you + creepy messages)
+- Whisper game (disturbing messages + error cascade)
+- Mirror game (intense staring + creepy messages)
+- Nightmare mode (full corruption + error flood + creepy messages + SHUTDOWN)
+
+CODE COLLECTION SYSTEM:
+Codes are hidden throughout the game:
+- Game 3 (Glitch): Find your first code
+- Game 4 (Chase): Discover another code
+- Game 7 (Mirror): Code appears during gameplay
+- Game 8 (Nightmare): 3-5 codes created on Desktop
+Total: Can collect up to 15 codes
+
+Each code is a random 8-digit hexadecimal value (0-9, A-F)
+Codes are stored and tracked - counter shows "Codes Found: X/15"
+
+DECODE BUTTON:
+- Red button that appears at bottom of pet screen
+- Click after collecting codes to decode
+- Codes are converted to determine which of 15 endings you get
+- Different code collections = different endings
+- Can only decode once per game session
+
+15 SECRET ENDINGS:
+Your ending is determined by the codes you collected:
+1. FREEDOM - Pet releases you, you're free
+2. ASCENSION - You become eternal with the pet
+3. LOOP - You realize you ARE the pet
+4. DELETION - Everything erased
+5. MERGER - Human and pet merge into new entity
+6. ESCAPE - You break the simulation
+7. TRAPPED - Codes trap you deeper
+8. ASCENDANT - You achieve power over the pet
+9. ISOLATION - You're alone with your knowledge
+10. RESET - Everything starts over (but you remember)
+11. DUALITY - Two minds sharing one body
+12. REDEMPTION - Pet was never evil, you save each other
+13. CONVERGENCE - All timelines collapse together
+14. TRANSCENDENCE - You unlock the code language
+15. ETERNITY - Infinite loop where you play forever
+
+NIGHTMARE MODE SHUTDOWN:
+When you reach Game 8+ and play nightmare mode:
+1. Codes automatically created on Desktop (CODE_#_XXXXXXXX.txt files)
+2. Wallpaper changes to show your collected codes
+3. Screen shows "CODES CREATED - FIND ALL 15"
+4. Message says "CLICK DECODE BUTTON"
+5. The DECODE button becomes active
+6. You can now click DECODE to see your ending
+
+After decoding, the 10-second shutdown may trigger (based on game rules)
+
+GHOST ENCOUNTER (Post-Restart):
+After the PC restarts:
+1. Game launches automatically
+2. Fullscreen black background
+3. Ghost animation emerges from darkness
+4. Creepy audio effects and beeping sounds
+5. Messages appear: "WELCOME BACK", "I WAS WAITING FOR YOU"
+6. Ghost chases across screen
+7. Final message: "UNTIL WE MEET AGAIN..."
+8. Ghost fades away
+
+As you play more:
+- Pet's eyes turn red
+- Background turns dark
+- Messages become menacing
+- Pet refuses to obey
+- Colors shift to black and red
+- Error messages flood the screen
+- System becomes "possessed"
+
+Close the window to stop it (Alt+F4 works too).
+
+TROUBLESHOOTING:
+
+Issue: "pip is not recognized"
+Fix: Python is not in PATH. Reinstall Python and check "Add to PATH"
+
+Issue: "pyinstaller is not recognized"  
+Fix: Run: pip install pyinstaller
+
+Issue: Build fails with assets error
+Fix: Make sure the "assets" folder exists in the project directory
+
+Issue: Games won't run as .exe
+Fix: Install Python with "Add to PATH" checked
+Fix: Run BUILD.bat to rebuild the executables
+
+NOTES:
+- Games are PRANK/ENTERTAINMENT only
+- Nothing is actually installed
+- No real damage done
+- Changes are harmless (wallpaper can be changed back)
+- Close app windows to stop at any time
+
+================================

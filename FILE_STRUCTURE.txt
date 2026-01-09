@@ -1,0 +1,162 @@
+HORROR GAMES - FILE STRUCTURE
+=============================
+
+PROJECT FILES:
+
+SOURCE CODE (Python):
+├── horror_game.py
+│   └── Main fake virus prank game
+│       - Shows fake Windows errors
+│       - Changes wallpaper
+│       - Flashes screen
+│       - Simulates BSOD
+│       - Makes error sounds
+│
+├── scary_pet.py
+│   └── Pet game that gets scary
+│       - Cute pet at start
+│       - Progressively corrupts
+│       - Multiple mini-games
+│       - Visual/audio effects
+│       - Triggers PC shutdown at Game 8+
+│       - Configures ghost encounter on restart
+│
+├── ghost_encounter.py
+│   └── Post-restart ghost animation
+│       - Fullscreen ghost animation
+│       - Creepy audio effects
+│       - Messages and taunting
+│       - Plays after PC restarts from shutdown
+│
+├── launcher.py
+│   └── Menu to choose games
+│       - Select Horror Game or Scary Pet
+│       - Clean UI
+│
+└── effects_advanced.py
+    └── Advanced effects library (for future expansion)
+
+CONFIGURATION & BUILD:
+├── requirements.txt
+│   └── Python dependencies (Pillow, PyInstaller)
+│
+├── BUILD.bat
+│   └── Build script - converts Python to .exe files
+│   └── Creates: HorrorGame.exe, ScaryPet.exe, launcher.exe
+│
+└── build_to_exe.py
+    └── Alternative build script (requires Python)
+
+DOCUMENTATION:
+├── README.md
+│   └── Main project documentation
+│       - Features overview
+│       - Quick start guide
+│       - Installation instructions
+│       - Troubleshooting
+│
+├── SETUP_GUIDE.txt
+│   └── Detailed setup and game guides
+│
+└── FILE_STRUCTURE.txt (this file)
+
+ASSETS:
+└── assets/
+    ├── README.txt
+    │   └── Info about assets folder
+    │
+    └── sounds.txt
+        └── Placeholder for sound files
+
+=============================
+
+QUICK START COMMANDS:
+=====================
+
+To run Python scripts directly:
+  cd C:\Users\Mylo\Downloads\horror
+  python launcher.py
+
+To build executables:
+  cd C:\Users\Mylo\Downloads\horror
+  BUILD.bat
+
+(BUILD.bat requires Python 3.7+ in PATH with Pillow and PyInstaller installed)
+
+=============================
+
+EXECUTABLE LOCATIONS (after building):
+=============================
+
+dist/
+├── HorrorGame.exe
+│   └── Fake virus prank game
+│
+├── ScaryPet.exe
+│   └── Scary pet game with shutdown feature
+│
+├── GhostEncounter.exe
+│   └── Post-restart ghost encounter
+│   └── (Triggered automatically after PC shutdown)
+│
+├── launcher.exe
+│   └── Game menu selector
+│
+└── Supporting files...
+
+Run any .exe directly without needing Python installed!
+
+IMPORTANT: Keep ghost_encounter.py in same directory as ScaryPet.py
+or copy GhostEncounter.exe to the same folder for shutdown feature to work
+
+=============================
+
+GAME FEATURES AT A GLANCE:
+==========================
+
+HORROR GAME:
+✓ Fake Windows errors
+✓ BSOD screen
+✓ Wallpaper changes
+✓ Screen flashing
+✓ Text corruption
+✓ Error sounds
+✓ Mouse jitter
+✓ Popup spam
+
+SCARY PET:
+✓ Cute at start
+✓ 8 mini-games
+✓ Progressive corruption
+✓ Visual transformation
+✓ Red eyes effect
+✓ Dark backgrounds
+✓ Creepy messages ("RUN", "HIDE", "I SEE YOU", etc.)
+✓ Eerie sounds
+✓ Error message cascades
+✓ PC SHUTDOWN on nightmare mode
+✓ Ghost encounter on restart
+
+GHOST ENCOUNTER:
+✓ Fullscreen experience
+✓ Animated ghost emergence
+✓ Creepy audio effects
+✓ Chasing animation
+✓ Haunting messages
+✓ Persistent tracking
+✓ Triggered on restart
+
+=============================
+
+TO CUSTOMIZE:
+==============
+
+1. Modify horror_game.py to add new effects
+2. Modify scary_pet.py to change pet games
+3. Add images/sounds to assets/ folder
+4. Rebuild with BUILD.bat
+
+Note: When building, use:
+  --add-data "assets;assets" flag to include custom assets
+
+=============================
